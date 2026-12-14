@@ -1,0 +1,20 @@
+{
+  "training_rows": 324,
+  "test_rows": 108,
+  "excluded": 68,
+  "training_correlations": {
+    "Study_Hours_Per_Week": 0.4983551809306785,
+    "Attendance_Pct": 0.46318974189330087
+  },
+  "feature": "Study_Hours_Per_Week",
+  "cutoff": 9.225000000000001,
+  "class_medians": {
+    "Fail": 5.15,
+    "Pass": 13.3
+  },
+  "accuracy": 0.8425925925925926,
+  "always_pass_accuracy": 0.9814814814814815,
+  "actual_fails": 2,
+  "detected_fails": 2,
+  "false_alarms": 17
+}

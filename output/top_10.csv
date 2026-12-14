@@ -1,0 +1,11 @@
+Student_ID,Name,Gender,Department,Section,Attendance_Pct,Study_Hours_Per_Week,Internet_Access,Parental_Education,Extracurricular,Math,Python,Statistics,DBMS,English,Exam_Date,Marks_Imputed,Attendance_Imputed,Study_Hours_Original,Study_Hours_Outlier,Statistics_Outlier,HOD,Block,Total,Average,Grade,Result,At_Risk
+S1368,Praveen Krishnan,Male,Mechanical,A,97.5,21.8,Yes,Primary,NSS,82.0,89.0,94.0,93.0,78.0,2025-11-09,False,False,21.8,False,True,Dr. Mohan,C,436.0,87.2,A,Pass,False
+S1490,Meena Krishnan,Female,CS,B,90.8,24.0,Yes,Graduate,Music,78.0,90.0,90.0,84.0,87.0,2025-11-06,False,False,24.0,False,False,Dr. Ramesh,A,429.0,85.8,A,Pass,False
+S1157,Manoj Murugan,Male,IT,A,83.4,27.5,Yes,Unknown,None,80.0,63.0,90.0,79.0,100.0,2025-11-12,True,False,28.6,True,False,Dr. Anitha,A,412.0,82.4,A,Pass,False
+S1297,Sowmya Krishnan,Female,CS,C,85.2,22.5,Yes,Primary,None,90.0,83.0,82.0,87.0,64.0,2025-11-04,True,False,22.5,False,False,Dr. Ramesh,A,406.0,81.2,A,Pass,False
+S1049,Lakshmi Devi,Female,ECE,B,94.9,24.0,Yes,High School,NSS,67.0,89.0,77.0,81.0,91.0,2025-11-08,False,False,24.0,False,False,Dr. Suresh,B,405.0,81.0,A,Pass,False
+S1204,Swetha Selvam,Female,CS,C,88.6,23.0,No,High School,Coding Club,73.0,83.0,87.0,88.0,69.0,2025-11-08,False,False,23.0,False,False,Dr. Ramesh,A,400.0,80.0,A,Pass,False
+S1298,Suresh Kumar,Male,Mechanical,B,80.1,25.3,No,Primary,Sports,73.0,84.0,80.0,83.0,78.0,2025-11-03,False,True,25.3,False,False,Dr. Mohan,C,398.0,79.6,B,Pass,False
+S1310,Manoj Babu,Male,ECE,A,77.6,27.5,No,Postgraduate,Sports,84.0,81.0,60.0,81.0,92.0,2025-11-03,False,False,28.0,True,False,Dr. Suresh,B,398.0,79.6,B,Pass,False
+S1075,Deepa Sundaram,Female,Mechanical,C,83.1,24.0,Yes,Graduate,Coding Club,86.0,78.0,71.0,74.0,85.0,2025-11-05,False,False,24.0,False,False,Dr. Mohan,C,394.0,78.8,B,Pass,False
+S1238,Karthik Selvam,Male,CS,A,82.3,25.9,Yes,Graduate,None,83.0,77.0,56.0,84.0,94.0,2025-11-05,False,False,25.9,False,False,Dr. Ramesh,A,394.0,78.8,B,Pass,False

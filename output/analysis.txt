@@ -1,0 +1,257 @@
+            size       mean   min   max
+Department                             
+CS           159  59.442767  38.2  85.8
+Commerce      49  59.191837  40.4  78.2
+ECE           94  61.608511  34.0  81.0
+IT           119  59.373109  35.6  82.4
+Mechanical    79  61.832911  33.2  87.2
+         size       mean   min   max
+Section                             
+A         156  60.287179  38.2  87.2
+B         173  59.653179  33.2  85.8
+C         171  60.633918  41.2  81.2
+         size       mean   min   max
+Gender                              
+Female    239  59.595816  33.2  85.8
+Male      253  60.860870  34.0  87.2
+Unknown     8  56.500000  43.6  73.8
+                 size       mean   min   max
+Internet_Access                             
+No                 88  57.231818  35.6  80.0
+Yes               412  60.817476  33.2  87.2
+Raw (510, 16)
+  Student_ID             Name  Gender Department Section  ...  Python  Statistics  DBMS English  Exam_Date
+0      S1017    Divya Murugan  Female         CS       C  ...    63.0        75.0  75.0    79.0 2025-11-12
+1      S1081     Meena Nathan  Female        ECE       B  ...    55.0        52.0  54.0    75.0 2025-11-07
+2      S1186     Rahul Selvam    Male         CS       B  ...    72.0        48.0  58.0    81.0 2025-11-10
+3      S1328    Suresh Pillai    Male         IT       C  ...    44.0        43.0  55.0    63.0 2025-11-06
+4      S1420  Janani Krishnan  Female         CS       B  ...    39.0        42.0  43.0    43.0 2025-11-05
+
+[5 rows x 16 columns]
+    Student_ID           Name  Gender Department Section  ...  Python  Statistics  DBMS English  Exam_Date
+505      S1441  Deepa Murugan  Female         IT       C  ...    65.0        70.0  47.0    58.0 2025-11-11
+506      S1132     Deepa Iyer  Female        ECE       C  ...    56.0        38.0  44.0    70.0 2025-11-09
+507      S1250    Gokul Raman    Male         CS       C  ...    58.0        53.0  63.0    49.0 2025-11-06
+508      S1153   Keerthi Devi  Female         CS       C  ...    75.0        70.0  73.0    67.0 2025-11-14
+509      S1363     Rahul Iyer    Male        ECE       C  ...    81.0        75.0  76.0    83.0 2025-11-06
+
+[5 rows x 16 columns]
+<class 'pandas.core.frame.DataFrame'>
+RangeIndex: 510 entries, 0 to 509
+Data columns (total 16 columns):
+ #   Column                Non-Null Count  Dtype         
+---  ------                --------------  -----         
+ 0   Student_ID            510 non-null    object        
+ 1   Name                  510 non-null    object        
+ 2   Gender                502 non-null    object        
+ 3   Department            510 non-null    object        
+ 4   Section               510 non-null    object        
+ 5   Attendance_Pct        490 non-null    float64       
+ 6   Study_Hours_Per_Week  495 non-null    float64       
+ 7   Internet_Access       510 non-null    object        
+ 8   Parental_Education    492 non-null    object        
+ 9   Extracurricular       510 non-null    object        
+ 10  Math                  495 non-null    float64       
+ 11  Python                498 non-null    float64       
+ 12  Statistics            510 non-null    float64       
+ 13  DBMS                  510 non-null    float64       
+ 14  English               500 non-null    float64       
+ 15  Exam_Date             510 non-null    datetime64[ns]
+dtypes: datetime64[ns](1), float64(7), object(8)
+memory usage: 63.9+ KB
+       Attendance_Pct  Study_Hours_Per_Week        Math  ...        DBMS     English                      Exam_Date
+count      490.000000            495.000000  495.000000  ...  510.000000  500.000000                            510
+mean        79.343265             13.661010   57.252525  ...   60.884314   64.146000  2025-11-08 05:02:07.058823424
+min         46.400000             -4.000000   12.000000  ...   22.000000   31.000000            2025-11-03 00:00:00
+25%         72.300000              9.500000   48.000000  ...   52.000000   56.000000            2025-11-06 00:00:00
+50%         80.100000             13.200000   57.000000  ...   61.000000   63.000000            2025-11-08 00:00:00
+75%         86.575000             16.700000   66.000000  ...   69.000000   73.000000            2025-11-11 00:00:00
+max        100.000000             90.000000   96.000000  ...   94.000000  100.000000            2025-11-14 00:00:00
+std         10.751195              8.384302   12.935329  ...   12.607274   12.243549                            NaN
+
+[8 rows x 8 columns]
+Student_ID              500
+Name                    234
+Gender                    4
+Department                5
+Section                   3
+Attendance_Pct          258
+Study_Hours_Per_Week    183
+Internet_Access           2
+Parental_Education        4
+Extracurricular           5
+Math                     65
+Python                   61
+Statistics               70
+DBMS                     65
+English                  64
+Exam_Date                12
+dtype: int64
+Student_ID               0
+Name                     0
+Gender                   8
+Department               0
+Section                  0
+Attendance_Pct          20
+Study_Hours_Per_Week    15
+Internet_Access          0
+Parental_Education      18
+Extracurricular          0
+Math                    15
+Python                  12
+Statistics               0
+DBMS                     0
+English                 10
+Exam_Date                0
+dtype: int64
+Cleaned (500, 28)
+  Student_ID              Name  Gender  Department Section  ...  Total  Average Grade Result At_Risk
+0      S1368  Praveen Krishnan    Male  Mechanical       A  ...  436.0     87.2     A   Pass   False
+1      S1490    Meena Krishnan  Female          CS       B  ...  429.0     85.8     A   Pass   False
+2      S1157     Manoj Murugan    Male          IT       A  ...  412.0     82.4     A   Pass   False
+3      S1297   Sowmya Krishnan  Female          CS       C  ...  406.0     81.2     A   Pass   False
+4      S1049      Lakshmi Devi  Female         ECE       B  ...  405.0     81.0     A   Pass   False
+
+[5 rows x 28 columns]
+    Student_ID             Name  Gender  Department Section  ...  Total  Average Grade Result At_Risk
+495      S1119   Manoj Krishnan    Male          CS       B  ...  191.0     38.2     F   Fail    True
+496      S1252  Dinesh Sundaram    Male          IT       A  ...  191.0     38.2     F   Fail    True
+497      S1460      Harish Babu    Male          IT       B  ...  178.0     35.6     F   Fail    True
+498      S1454  Naveen Sundaram    Male         ECE       B  ...  170.0     34.0     F   Fail    True
+499      S1416    Anitha Nathan  Female  Mechanical       B  ...  166.0     33.2     F   Fail    True
+
+[5 rows x 28 columns]
+<class 'pandas.core.frame.DataFrame'>
+RangeIndex: 500 entries, 0 to 499
+Data columns (total 28 columns):
+ #   Column                Non-Null Count  Dtype         
+---  ------                --------------  -----         
+ 0   Student_ID            500 non-null    object        
+ 1   Name                  500 non-null    object        
+ 2   Gender                500 non-null    object        
+ 3   Department            500 non-null    object        
+ 4   Section               500 non-null    object        
+ 5   Attendance_Pct        500 non-null    float64       
+ 6   Study_Hours_Per_Week  500 non-null    float64       
+ 7   Internet_Access       500 non-null    object        
+ 8   Parental_Education    500 non-null    object        
+ 9   Extracurricular       500 non-null    object        
+ 10  Math                  500 non-null    float64       
+ 11  Python                500 non-null    float64       
+ 12  Statistics            500 non-null    float64       
+ 13  DBMS                  500 non-null    float64       
+ 14  English               500 non-null    float64       
+ 15  Exam_Date             500 non-null    datetime64[ns]
+ 16  Marks_Imputed         500 non-null    bool          
+ 17  Attendance_Imputed    500 non-null    bool          
+ 18  Study_Hours_Original  500 non-null    object        
+ 19  Study_Hours_Outlier   500 non-null    bool          
+ 20  Statistics_Outlier    500 non-null    bool          
+ 21  HOD                   500 non-null    object        
+ 22  Block                 500 non-null    object        
+ 23  Total                 500 non-null    float64       
+ 24  Average               500 non-null    float64       
+ 25  Grade                 500 non-null    object        
+ 26  Result                500 non-null    object        
+ 27  At_Risk               500 non-null    bool          
+dtypes: bool(5), datetime64[ns](1), float64(9), object(13)
+memory usage: 92.4+ KB
+       Attendance_Pct  Study_Hours_Per_Week        Math  ...            Exam_Date       Total     Average
+count      500.000000            500.000000  500.000000  ...                  500  500.000000  500.000000
+mean        79.388800             13.192000   57.364000  ...  2025-11-08 05:16:48  300.932000   60.186400
+min         46.400000              0.500000   12.000000  ...  2025-11-03 00:00:00  166.000000   33.200000
+25%         72.650000              9.700000   49.000000  ...  2025-11-06 00:00:00  266.750000   53.350000
+50%         80.100000             13.250000   57.000000  ...  2025-11-08 00:00:00  299.000000   59.800000
+75%         86.225000             16.500000   65.250000  ...  2025-11-11 00:00:00  337.000000   67.400000
+max        100.000000             27.500000   96.000000  ...  2025-11-14 00:00:00  436.000000   87.200000
+std         10.496421              5.150743   12.803255  ...                  NaN   48.728516    9.745703
+
+[8 rows x 10 columns]
+Student_ID              500
+Name                    234
+Gender                    3
+Department                5
+Section                   3
+Attendance_Pct          258
+Study_Hours_Per_Week    178
+Internet_Access           2
+Parental_Education        5
+Extracurricular           5
+Math                     65
+Python                   61
+Statistics               70
+DBMS                     65
+English                  64
+Exam_Date                12
+Marks_Imputed             2
+Attendance_Imputed        2
+Study_Hours_Original    184
+Study_Hours_Outlier       2
+Statistics_Outlier        2
+HOD                       5
+Block                     4
+Total                   177
+Average                 177
+Grade                     6
+Result                    2
+At_Risk                   2
+dtype: int64
+Student_ID              0
+Name                    0
+Gender                  0
+Department              0
+Section                 0
+Attendance_Pct          0
+Study_Hours_Per_Week    0
+Internet_Access         0
+Parental_Education      0
+Extracurricular         0
+Math                    0
+Python                  0
+Statistics              0
+DBMS                    0
+English                 0
+Exam_Date               0
+Marks_Imputed           0
+Attendance_Imputed      0
+Study_Hours_Original    0
+Study_Hours_Outlier     0
+Statistics_Outlier      0
+HOD                     0
+Block                   0
+Total                   0
+Average                 0
+Grade                   0
+Result                  0
+At_Risk                 0
+dtype: int64
+Five records [{'Student_ID': 'S1368', 'Name': 'Praveen Krishnan', 'Gender': 'Male', 'Department': 'Mechanical', 'Section': 'A', 'Attendance_Pct': 97.5, 'Study_Hours_Per_Week': 21.8, 'Internet_Access': 'Yes', 'Parental_Education': 'Primary', 'Extracurricular': 'NSS', 'Math': 82.0, 'Python': 89.0, 'Statistics': 94.0, 'DBMS': 93.0, 'English': 78.0, 'Exam_Date': Timestamp('2025-11-09 00:00:00'), 'Marks_Imputed': False, 'Attendance_Imputed': False, 'Study_Hours_Original': 21.8, 'Study_Hours_Outlier': False, 'Statistics_Outlier': True, 'HOD': 'Dr. Mohan', 'Block': 'C', 'Total': 436.0, 'Average': 87.2, 'Grade': 'A', 'Result': 'Pass', 'At_Risk': False}, {'Student_ID': 'S1490', 'Name': 'Meena Krishnan', 'Gender': 'Female', 'Department': 'CS', 'Section': 'B', 'Attendance_Pct': 90.8, 'Study_Hours_Per_Week': 24.0, 'Internet_Access': 'Yes', 'Parental_Education': 'Graduate', 'Extracurricular': 'Music', 'Math': 78.0, 'Python': 90.0, 'Statistics': 90.0, 'DBMS': 84.0, 'English': 87.0, 'Exam_Date': Timestamp('2025-11-06 00:00:00'), 'Marks_Imputed': False, 'Attendance_Imputed': False, 'Study_Hours_Original': 24.0, 'Study_Hours_Outlier': False, 'Statistics_Outlier': False, 'HOD': 'Dr. Ramesh', 'Block': 'A', 'Total': 429.0, 'Average': 85.8, 'Grade': 'A', 'Result': 'Pass', 'At_Risk': False}, {'Student_ID': 'S1157', 'Name': 'Manoj Murugan', 'Gender': 'Male', 'Department': 'IT', 'Section': 'A', 'Attendance_Pct': 83.4, 'Study_Hours_Per_Week': 27.5, 'Internet_Access': 'Yes', 'Parental_Education': 'Unknown', 'Extracurricular': 'None', 'Math': 80.0, 'Python': 63.0, 'Statistics': 90.0, 'DBMS': 79.0, 'English': 100.0, 'Exam_Date': Timestamp('2025-11-12 00:00:00'), 'Marks_Imputed': True, 'Attendance_Imputed': False, 'Study_Hours_Original': 28.6, 'Study_Hours_Outlier': True, 'Statistics_Outlier': False, 'HOD': 'Dr. Anitha', 'Block': 'A', 'Total': 412.0, 'Average': 82.4, 'Grade': 'A', 'Result': 'Pass', 'At_Risk': False}, {'Student_ID': 'S1297', 'Name': 'Sowmya Krishnan', 'Gender': 'Female', 'Department': 'CS', 'Section': 'C', 'Attendance_Pct': 85.2, 'Study_Hours_Per_Week': 22.5, 'Internet_Access': 'Yes', 'Parental_Education': 'Primary', 'Extracurricular': 'None', 'Math': 90.0, 'Python': 83.0, 'Statistics': 82.0, 'DBMS': 87.0, 'English': 64.0, 'Exam_Date': Timestamp('2025-11-04 00:00:00'), 'Marks_Imputed': True, 'Attendance_Imputed': False, 'Study_Hours_Original': 22.5, 'Study_Hours_Outlier': False, 'Statistics_Outlier': False, 'HOD': 'Dr. Ramesh', 'Block': 'A', 'Total': 406.0, 'Average': 81.2, 'Grade': 'A', 'Result': 'Pass', 'At_Risk': False}, {'Student_ID': 'S1049', 'Name': 'Lakshmi Devi', 'Gender': 'Female', 'Department': 'ECE', 'Section': 'B', 'Attendance_Pct': 94.9, 'Study_Hours_Per_Week': 24.0, 'Internet_Access': 'Yes', 'Parental_Education': 'High School', 'Extracurricular': 'NSS', 'Math': 67.0, 'Python': 89.0, 'Statistics': 77.0, 'DBMS': 81.0, 'English': 91.0, 'Exam_Date': Timestamp('2025-11-08 00:00:00'), 'Marks_Imputed': False, 'Attendance_Imputed': False, 'Study_Hours_Original': 24.0, 'Study_Hours_Outlier': False, 'Statistics_Outlier': False, 'HOD': 'Dr. Suresh', 'Block': 'B', 'Total': 405.0, 'Average': 81.0, 'Grade': 'A', 'Result': 'Pass', 'At_Risk': False}]
+First names ['Praveen', 'Meena', 'Manoj', 'Sowmya', 'Lakshmi'] Initials ['P', 'M', 'M', 'S', 'L']
+Departments ['CS', 'Commerce', 'ECE', 'IT', 'Mechanical']
+Sample totals {'S1368': 436.0, 'S1490': 429.0, 'S1157': 412.0, 'S1297': 406.0, 'S1049': 405.0}
+Marks above 75 [82.0, 89.0, 94.0, 93.0, 78.0, 78.0, 90.0, 90.0, 84.0, 87.0, 80.0, 90.0, 79.0, 100.0, 90.0, 83.0, 82.0, 87.0, 89.0, 77.0, 81.0, 91.0]
+Same using filter [82.0, 89.0, 94.0, 93.0, 78.0, 78.0, 90.0, 90.0, 84.0, 87.0, 80.0, 90.0, 79.0, 100.0, 90.0, 83.0, 82.0, 87.0, 89.0, 77.0, 81.0, 91.0]
+Praveen Krishnan Top 10 student
+Anitha Nathan Needs support
+Shape (500, 5) Dimensions 2
+Reshaped (2500, 1)
+Subjects mean [57.364 62.78  55.502 61.05  64.236]
+Subjects max [ 96.  94. 100.  94. 100.]
+Subjects min [12. 32.  0. 22. 31.]
+Students (first five) mean [87.2 85.8 82.4 81.2 81. ]
+Students (first five) max [ 94.  90. 100.  90.  91.]
+Students (first five) min [78. 78. 63. 64. 67.]
+Grace marks demonstration only [[ 87.  94.  99.  98.  83.]
+ [ 83.  95.  95.  89.  92.]
+ [ 85.  68.  95.  84. 100.]
+ [ 95.  88.  87.  92.  69.]
+ [ 72.  94.  82.  86.  96.]]
+{'mean': np.float64(60.18639999999999), 'median': np.float64(59.8), 'modes': [59.8], 'variance': np.float64(94.97873250501003), 'std': np.float64(9.74570328426892), 'percentiles': {0.25: 53.35, 0.5: 59.8, 0.75: 67.4, 0.9: 73.02000000000001}}
+                      Study_Hours_Per_Week  Attendance_Pct   Average
+Study_Hours_Per_Week              1.000000        0.059858  0.780701
+Attendance_Pct                    0.059858        1.000000  0.423529
+Average                           0.780701        0.423529  1.000000
+                      Study_Hours_Per_Week  Attendance_Pct    Average
+Study_Hours_Per_Week             26.530156        3.236173  39.189350
+Attendance_Pct                    3.236173      110.174864  43.324897
+Average                          39.189350       43.324897  94.978733
