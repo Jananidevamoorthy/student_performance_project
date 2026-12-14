@@ -69,3 +69,5 @@ a cutoff. Only the selected input is used to predict a held-out student's
 result. Compare prediction_metrics.json with the always-pass baseline.
 The very small fail group makes this unsuitable for real student decisions.
 The demo leaves official grades and the at-risk list unchanged.
+# student_performance_project
+Student Performance Analyzer is a software application used to analyze and monitor students' academic performance based on their marks, grades, and attendance. It helps teachers identify students' strengths and weaknesses, track progress, and generate performance reports to improve academic results.
